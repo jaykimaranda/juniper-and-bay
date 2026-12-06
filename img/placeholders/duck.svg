@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img">
+  <title>Placeholder for a photograph of the oven roasted duck</title>
+  <rect width="960" height="720" fill="#1A1612"/>
+  <rect x="28" y="28" width="904" height="664" fill="none" stroke="#B8860B" stroke-opacity="0.45"/>
+  <ellipse cx="480" cy="300" rx="210" ry="78" fill="none" stroke="#C8BBAE" stroke-opacity="0.55" stroke-width="2"/>
+  <ellipse cx="480" cy="300" rx="120" ry="42" fill="#2A2118"/>
+  <path d="M400 292c30-28 70-28 110-6 18 10 28 10 48 2" fill="none" stroke="#8A6408" stroke-width="3"/>
+  <text x="480" y="438" text-anchor="middle" fill="#F3E6C4" font-family="Georgia, 'Times New Roman', serif" font-size="32">Photograph to come</text>
+  <text x="480" y="478" text-anchor="middle" fill="#B8860B" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="3">OVEN ROASTED DUCK</text>
+</svg>
