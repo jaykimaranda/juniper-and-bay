@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juniper &amp; Bay | Modern Australian and European fine dining in Como</title>
+  <meta name="description" content="Intimate Modern Australian and European fine dining at Juniper &amp; Bay, 3 Preston Street, Como WA. Tuesday to Saturday from 5.30pm. Book a table.">
+  <link rel="canonical" href="https://juniperandbay.com.au/">
+  <meta name="theme-color" content="#0D0D0D">
+  <meta name="geo.region" content="AU-WA">
+  <meta name="geo.placename" content="Como, Western Australia">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Juniper &amp; Bay">
+  <meta property="og:title" content="Juniper &amp; Bay | Fine dining in Como">
+  <meta property="og:description" content="Intimate Modern Australian and European fine dining at 3 Preston Street, Como. Tuesday to Saturday from 5.30pm.">
+  <meta property="og:url" content="https://juniperandbay.com.au/">
+  <meta property="og:image" content="https://juniperandbay.com.au/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_AU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Juniper &amp; Bay | Fine dining in Como">
+  <meta name="twitter:description" content="Intimate Modern Australian and European fine dining at 3 Preston Street, Como.">
+  <meta name="twitter:image" content="https://juniperandbay.com.au/img/og.jpg">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preload" href="fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="img/hero-1280.avif" as="image" type="image/avif" imagesrcset="img/hero-640.avif 640w, img/hero-960.avif 960w, img/hero-1280.avif 1280w, img/hero-1920.avif 1920w" imagesizes="100vw" fetchpriority="high">
+  <!-- css:start -->
+<style>
+/* Juniper & Bay
+   Gold #B8860B, gold-dark #8A6408 (hover, and gold text on cream),
+   ink #0D0D0D, cream #FAF1ED.
+   Cormorant Garamond and Open Sans are SIL Open Font License. See fonts/OFL.txt. */
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("fonts/cormorant-garamond.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2212, U+00B0;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url("fonts/open-sans.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2212, U+00B0;
+}
+
+:root {
+  --gold: #b8860b;
+  --gold-dark: #8a6408;
+  --ink: #0d0d0d;
+  --cream: #faf1ed;
+  --ink-soft: #2a241e;
+  --muted: #5c534a;
+  --line: rgba(250, 241, 237, 0.18);
+  --serif: "Cormorant Garamond", Merriweather, Georgia, "Palatino Linotype", Palatino, serif;
+  --sans: "Open Sans", "Segoe UI", sans-serif;
+  --wrap: 70rem;
+  --header: 5.25rem;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; overflow-x: clip; }
+
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--cream);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  font-weight: 400;
+}
+
+img { max-width: 100%; height: auto; }
+
+h1, h2, h3, p { overflow-wrap: break-word; }
+
+h1, h2, h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+}
+
+h1 { margin: 0 0 1rem; font-size: clamp(2.55rem, 6.5vw, 5.15rem); }
+h2 { margin: 0 0 1rem; font-size: clamp(2.35rem, 4.5vw, 3.9rem); }
+h3 { margin: 0; font-size: 1.7rem; line-height: 1.15; }
+
+p { margin: 0 0 1rem; }
+
+a { color: inherit; }
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.bg-cream :focus-visible,
+.sub :focus-visible { outline-color: var(--gold-dark); }
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  z-index: 80;
+  transform: translateY(-160%);
+  background: var(--gold);
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.65rem 1rem;
+}
+
+.skip:focus { transform: none; }
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.wrap {
+  width: min(var(--wrap), calc(100% - 2.5rem));
+  margin-inline: auto;
+}
+
+.narrow { width: min(40rem, 100%); margin-inline: auto; }
+
+.center { text-align: center; }
+
+.bg-cream { background: var(--cream); color: var(--ink-soft); }
+.bg-ink { background: var(--ink); color: var(--cream); }
+
+.kicker {
+  margin: 0 0 0.85rem;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.bg-cream .kicker { color: var(--gold-dark); }
+
+.lead { font-size: 1.2rem; line-height: 1.5; }
+
+.muted { color: var(--muted); }
+
+.bg-ink .muted,
+.hero .muted,
+.contact .muted,
+.site-footer .muted { color: #c8bbae; }
+
+.label {
+  margin: 0 0 0.8rem;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.addr {
+  margin: 0 0 0.35rem;
+  font-family: var(--serif);
+  font-size: clamp(1.7rem, 2.4vw, 2.15rem);
+  line-height: 1.15;
+  color: var(--cream);
+}
+
+.section { padding: 4.25rem 0; }
+@media (min-width: 800px) { .section { padding: 6rem 0; } }
+
+.grid-2 {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+@media (min-width: 860px) {
+  .grid-2 { grid-template-columns: 1fr 1fr; gap: 4rem; }
+  .grid-2.story { grid-template-columns: 0.92fr 1.08fr; }
+}
+
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  align-items: center;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.75rem 1.35rem;
+  border: 1px solid transparent;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  line-height: 1.2;
+  cursor: pointer;
+  background: transparent;
+  color: inherit;
+}
+
+.btn-gold { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+.btn-gold:hover { background: var(--gold-dark); border-color: var(--gold-dark); color: var(--cream); }
+
+.btn-outline { border-color: var(--gold); color: var(--cream); }
+.btn-outline:hover { background: var(--gold-dark); border-color: var(--gold-dark); color: var(--cream); }
+
+.btn-ghost { border-color: rgba(250, 241, 237, 0.72); color: var(--cream); }
+.btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+.btn-dark { border-color: var(--ink); color: var(--ink); }
+.btn-dark:hover { background: var(--ink); color: var(--cream); }
+
+.btn-light { background: #fff; border-color: #e6dbd4; color: var(--ink); }
+.btn-light:hover { background: var(--ink); border-color: var(--ink); color: var(--cream); }
+
+.frame { margin: 0; background: #1a1612; overflow: hidden; }
+.frame img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+
+/* Header */
+.site-header {
+  color: var(--cream);
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: var(--header);
+  padding: 0.75rem 1.15rem;
+  background: linear-gradient(180deg, rgba(13, 13, 13, 0.72), rgba(13, 13, 13, 0));
+}
+
+.site-header.is-stuck,
+.site-header:has(.nav[open]),
+.sub .site-header {
+  background: rgba(13, 13, 13, 0.96);
+  box-shadow: inset 0 -1px 0 rgba(184, 134, 11, 0.35);
+}
+
+.logo { display: flex; line-height: 0; flex: none; }
+.logo img { width: 72px; height: 72px; }
+
+.nav { position: relative; }
+
+.nav-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  cursor: pointer;
+  list-style: none;
+  color: var(--cream);
+}
+
+.nav-toggle::-webkit-details-marker { display: none; }
+
+.bars,
+.bars::before,
+.bars::after {
+  display: block;
+  width: 1.35rem;
+  height: 1px;
+  background: var(--cream);
+  position: relative;
+}
+
+.bars::before,
+.bars::after {
+  content: "";
+  position: absolute;
+  left: 0;
+}
+
+.bars::before { top: -6px; }
+.bars::after { top: 6px; }
+
+.nav-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.nav:not([open]) .nav-panel { display: none; }
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  display: block;
+  padding: 0.85rem 0;
+  color: var(--cream);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.nav-list a:hover,
+.nav-list a[aria-current="page"] { color: var(--gold); }
+
+.nav-panel .btn { margin-top: 0.75rem; }
+
+@media (max-width: 1039px) {
+  .nav-panel {
+    position: absolute;
+    top: calc(100% + 0.35rem);
+    right: 0;
+    width: min(22rem, calc(100vw - 1.5rem));
+    padding: 0.5rem 1.25rem 1.25rem;
+    background: rgba(13, 13, 13, 0.98);
+    border: 1px solid rgba(184, 134, 11, 0.35);
+  }
+  body.nav-open { overflow: hidden; }
+}
+
+@media (min-width: 1040px) {
+  .site-header { padding-inline: 2rem; }
+  .logo img { width: 86px; height: 86px; }
+  .nav { margin-left: auto; }
+  .nav-toggle { display: none; }
+  .nav-panel,
+  .nav:not([open]) .nav-panel {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.65rem;
+    position: static;
+    width: auto;
+    padding: 0;
+    background: none;
+    border: 0;
+  }
+  .nav-list { display: flex; gap: 1.65rem; }
+  .nav-list a { padding: 0.4rem 0; font-size: 0.78rem; }
+  .nav-panel .btn { margin-top: 0; }
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: var(--ink);
+  overflow: hidden;
+}
+
+.hero-media { position: relative; height: 46svh; min-height: 15rem; }
+
+.hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(13, 13, 13, 0.12) 20%, var(--ink) 100%);
+  pointer-events: none;
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 1;
+  padding: 0.25rem 1.25rem 2.25rem;
+  text-align: center;
+}
+
+.hero-sub { margin-bottom: 1.15rem; font-size: 1.05rem; }
+
+.award { margin: 0 0 1.35rem; }
+
+.award a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  max-width: min(34rem, 100%);
+  color: var(--cream);
+  text-decoration: none;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.45;
+}
+
+.award a span { flex: 1 1 12rem; text-wrap: balance; }
+
+.award a:hover { color: var(--gold); }
+
+.laurel { width: 1.35rem; height: 2.15rem; flex: none; }
+.laurel-r { transform: scaleX(-1); }
+
+.hero-actions { display: grid; gap: 0.75rem; }
+.hero-actions .btn { width: 100%; }
+
+.hero-facts { display: none; }
+
+@media (min-width: 720px) {
+  .hero { display: block; }
+  .hero-media { position: absolute; inset: 0; height: auto; min-height: 0; }
+  .hero-media::after {
+    background: linear-gradient(90deg, #0d0d0d 0%, rgba(13, 13, 13, 0.94) 36%, rgba(13, 13, 13, 0.42) 62%, rgba(13, 13, 13, 0.55) 100%);
+  }
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100svh;
+    text-align: left;
+    width: min(38rem, calc(100% - 3rem));
+    margin-left: max(1.5rem, calc((100vw - var(--wrap)) / 2));
+    padding: 7rem 0 7.5rem;
+  }
+  .hero-actions { display: flex; flex-wrap: wrap; }
+  .hero-actions .btn { width: auto; }
+  .hero-facts {
+    display: grid;
+    position: absolute;
+    z-index: 1;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    grid-template-columns: 1fr;
+    border-top: 1px solid rgba(184, 134, 11, 0.55);
+    background: linear-gradient(180deg, rgba(13, 13, 13, 0.15), rgba(13, 13, 13, 0.82));
+  }
+  .hero-facts p {
+    margin: 0;
+    padding: 0.85rem 1rem;
+    text-align: center;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .hero-facts p + p { border-top: 1px solid var(--line); }
+}
+
+@media (min-width: 980px) {
+  .hero-facts { grid-template-columns: 1.15fr 1.2fr 0.9fr; }
+  .hero-facts p { font-size: 0.74rem; letter-spacing: 0.14em; padding: 1.05rem 0.75rem; }
+  .hero-facts p + p { border-top: 0; border-left: 1px solid var(--line); }
+}
+
+@media (max-width: 719px) {
+  .desk-only { display: none; }
+}
+
+@media (min-width: 720px) {
+  .mobile-only { display: none; }
+}
+
+/* Story, duck, degustation */
+.story p:last-child,
+.duck-copy p:last-child { margin-bottom: 0; }
+
+.price-line {
+  margin: 0 0 1.5rem;
+  font-family: var(--serif);
+  font-size: clamp(1.6rem, 2.5vw, 2rem);
+}
+
+.band {
+  background: #140f0c;
+  color: var(--cream);
+  text-align: center;
+  padding: 1.35rem 1rem;
+  border-top: 1px solid rgba(184, 134, 11, 0.35);
+  border-bottom: 1px solid rgba(184, 134, 11, 0.35);
+}
+
+.band a {
+  text-decoration: none;
+  font-family: var(--serif);
+  font-size: clamp(1.55rem, 3vw, 2.15rem);
+  letter-spacing: 0.01em;
+}
+
+.band a:hover { color: var(--gold); }
+.band em { font-style: normal; color: var(--gold); }
+
+.gallery li { overflow: hidden; min-width: 0; }
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--ink);
+}
+
+.gallery li:last-child { grid-column: 1 / -1; }
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: 11.5rem;
+  object-fit: cover;
+  background: #1a1612;
+}
+
+@media (min-width: 900px) {
+  .gallery { grid-template-columns: 1.15fr 0.82fr 1.25fr 0.78fr 0.9fr; gap: 0; }
+  .gallery li:last-child { grid-column: auto; }
+  .gallery img { height: 17.5rem; }
+}
+
+/* Contact */
+.contact { background: #100e0c; }
+
+.contact a:not(.btn) { color: var(--cream); text-underline-offset: 0.18em; }
+.contact a:not(.btn):hover { color: var(--gold); }
+
+.social { margin: 1.25rem 0 0; }
+.social a { text-decoration: none; }
+.social a:hover { text-decoration: underline; }
+
+.map {
+  position: relative;
+  min-height: 22rem;
+  background: #12100e;
+  overflow: hidden;
+}
+
+.map-facade,
+.map-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+.map-facade { display: grid; place-items: center; }
+
+.map-facade svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+.map-card {
+  position: relative;
+  z-index: 1;
+  width: min(18rem, calc(100% - 2rem));
+  padding: 1.1rem 1.15rem 1.15rem;
+  background: rgba(13, 13, 13, 0.88);
+  border: 1px solid rgba(184, 134, 11, 0.55);
+  text-align: center;
+}
+
+.map-card p { margin: 0 0 0.85rem; }
+.map-card .btn,
+.map-card .text-link { width: 100%; }
+
+.text-link {
+  display: inline-flex;
+  justify-content: center;
+  margin-top: 0.55rem;
+  font-size: 0.85rem;
+}
+
+.map-frame { filter: grayscale(0.35) invert(0.9) hue-rotate(175deg) contrast(0.95) brightness(0.9); }
+
+@media (min-width: 860px) {
+  .contact-grid { grid-template-columns: 1.05fr 0.95fr; }
+  .map { order: -1; min-height: 100%; }
+}
+
+/* Footer */
+.site-footer {
+  padding: 2.5rem 0 2rem;
+  text-align: center;
+  background: var(--ink);
+  color: var(--cream);
+  border-top: 1px solid rgba(184, 134, 11, 0.28);
+}
+
+.site-footer .logo { display: inline-flex; margin-bottom: 1rem; }
+.site-footer .logo img { width: 64px; height: 64px; }
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 1.1rem;
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+
+.footer-links a {
+  color: var(--cream);
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.footer-links a:hover { color: var(--gold); }
+
+.fine { margin: 0; color: #c8bbae; font-size: 0.8rem; }
+
+/* Menu page */
+.sub { background: var(--cream); color: var(--ink-soft); }
+
+.banner { position: relative; min-height: 16rem; display: grid; align-items: end; background: #1a1612; color: var(--cream); }
+.banner picture, .banner img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 80% center; }
+.banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(13, 13, 13, 0.82) 0%, rgba(13, 13, 13, 0.35) 70%);
+}
+.banner-copy { position: relative; z-index: 1; padding: calc(var(--header) + 2rem) 0 2.2rem; }
+.banner h1 { color: var(--cream); font-size: clamp(3rem, 6vw, 4.6rem); }
+.banner .kicker { color: var(--gold); }
+
+.menu-wrap { width: min(46rem, calc(100% - 2.5rem)); margin: 0 auto; padding: 3.5rem 0 1rem; }
+
+.menu-block { padding: 0 0 2.75rem; }
+.menu-block + .menu-block { border-top: 1px solid rgba(138, 100, 8, 0.28); padding-top: 2.5rem; }
+
+.course-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.course-price {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.7rem;
+  color: var(--gold-dark);
+}
+
+.dish { margin: 0 0 1rem; }
+.dish h3, .dish .name {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.45rem;
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+.dish p { margin: 0.15rem 0 0; color: var(--muted); }
+
+.wine {
+  margin: 0.2rem 0 0;
+  color: var(--gold-dark);
+  font-size: 0.95rem;
+}
+
+.rule {
+  border: 0;
+  border-top: 1px solid rgba(13, 13, 13, 0.15);
+  margin: 1.25rem 0;
+}
+
+.sheet {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5rem 0 1rem;
+  font-size: 0.98rem;
+}
+
+.sheet caption {
+  text-align: left;
+  font-weight: 600;
+  padding-bottom: 0.6rem;
+}
+
+.sheet th, .sheet td {
+  text-align: left;
+  padding: 0.45rem 0.4rem 0.45rem 0;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(13, 13, 13, 0.08);
+}
+
+.sheet th { font-weight: 600; }
+.sheet td.num, .sheet th.num { text-align: right; white-space: nowrap; }
+
+.drinks {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 760px) {
+  .drinks { grid-template-columns: 1fr 1fr; }
+}
+
+.download { margin: 0.4rem 0 0; font-size: 0.92rem; }
+.download a { color: var(--gold-dark); }
+
+.todo {
+  margin: 1rem 0;
+  padding: 0.85rem 1rem;
+  border-left: 3px solid var(--gold-dark);
+  background: #f3e6d8;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.todo strong { font-weight: 700; }
+
+.note { font-size: 0.95rem; color: var(--muted); }
+
+.feature {
+  display: grid;
+  gap: 1.25rem;
+  align-items: center;
+  margin: 1rem 0 0;
+}
+
+@media (min-width: 700px) {
+  .feature { grid-template-columns: 16rem 1fr; }
+}
+
+.feature img { width: 100%; height: auto; display: block; }
+
+.plain-list { margin: 0 0 1rem; padding-left: 1.1rem; }
+.plain-list li { margin: 0.2rem 0; }
+
+.sub .site-footer { margin-top: 1rem; }
+.page-offset { padding-top: 8rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero-reveal { opacity: 1 !important; transform: none !important; }
+}
+
+section, .band, .banner { scroll-margin-top: 5.5rem; }
+
+</style>
+<!-- css:end -->
+  <script>
+    try {
+      if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("has-motion");
+      }
+    } catch (e) {}
+  </script>
+  <style>.has-motion .hero-reveal{opacity:0}</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "@id": "https://juniperandbay.com.au/#restaurant",
+    "name": "Juniper & Bay",
+    "image": [
+      "https://juniperandbay.com.au/img/og.jpg",
+      "https://juniperandbay.com.au/img/logo-white.png"
+    ],
+    "url": "https://juniperandbay.com.au/",
+    "telephone": "+61893679905",
+    "email": "bookings@juniperandbay.com.au",
+    "priceRange": "$$$",
+    "servesCuisine": ["Modern Australian", "European"],
+    "acceptsReservations": "https://bookings.nowbookit.com/?accountid=747b471a-d9e9-45ab-a872-7ce4dbbeca39&venueid=2345&theme=light&colors=hex,b8860b&font=Open%20Sans",
+    "menu": "https://juniperandbay.com.au/menu.html",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3 Preston Street",
+      "addressLocality": "Como",
+      "addressRegion": "WA",
+      "postalCode": "6152",
+      "addressCountry": "AU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -31.994447,
+      "longitude": 115.8569531
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "17:30",
+      "description": "Until late. Last kitchen orders by 9pm."
+    }],
+    "sameAs": [
+      "https://www.facebook.com/profile.php?id=61578388675672",
+      "http://www.tripadvisor.com.au/Restaurant_Review-g261673-d6895742-Reviews-Juniper_Bay-Como_Greater_Perth_Western_Australia.html",
+      "https://instagram.com/juniperandbay/",
+      "http://www.yelp.com.au/biz/juniper-and-bay-como",
+      "https://www.goguide.com.au/wa/como/juniper--bay-48424651.html"
+    ]
+  }
+  </script>
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <picture>
+        <source type="image/avif" srcset="img/logo-184.avif 184w, img/logo-314.avif 314w" sizes="86px">
+        <img src="img/logo-white.png" width="86" height="86" alt="Juniper &amp; Bay">
+      </picture>
+    </a>
+    <details class="nav" id="site-nav" open>
+      <summary class="nav-toggle">
+        <span class="sr">Menu</span>
+        <span class="bars" aria-hidden="true"></span>
+      </summary>
+      <div class="nav-panel" id="nav-panel">
+        <ul class="nav-list">
+          <li><a href="menu.html">Menus</a></li>
+          <li><a href="#restaurant">The restaurant</a></li>
+          <li><a href="#story">Our story</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-outline" href="https://bookings.nowbookit.com/?accountid=747b471a-d9e9-45ab-a872-7ce4dbbeca39&amp;venueid=2345&amp;theme=light&amp;colors=hex,b8860b&amp;font=Open%20Sans" target="_blank" rel="noopener noreferrer">Book a table<span class="sr"> (opens in a new tab)</span></a>
+      </div>
+    </details>
+  </header>
+  <script>
+    (function () {
+      var nav = document.getElementById("site-nav");
+      if (nav && matchMedia("(max-width: 1039px)").matches) nav.removeAttribute("open");
+    })();
+  </script>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <picture>
+          <source type="image/avif" srcset="img/hero-640.avif 640w, img/hero-960.avif 960w, img/hero-1280.avif 1280w, img/hero-1920.avif 1920w" sizes="100vw">
+          <source type="image/webp" srcset="img/hero-640.webp 640w, img/hero-960.webp 960w, img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" sizes="100vw">
+          <img src="img/hero.jpg" width="2048" height="843" alt="The dining room at Juniper and Bay in Como, with set tables, wine shelves and low warm light." fetchpriority="high">
+        </picture>
+      </div>
+      <div class="hero-copy">
+        <p class="kicker hero-reveal"><span class="desk-only">Modern Australian &amp; European · </span>Como, Western Australia</p>
+        <h1 id="hero-title" class="hero-reveal"><span class="sr">Juniper &amp; Bay. </span>Berries, leaves<br class="desk-only"> and twenty years<br class="desk-only"> of one perfect duck.</h1>
+        <p class="hero-sub hero-reveal desk-only">Intimate fine dining on the river end of Preston Street.</p>
+        <p class="hero-sub hero-reveal mobile-only">Modern Australian &amp; European.<br>Tuesday – Saturday, 5.30pm – late.</p>
+        <p class="award hero-reveal">
+          <a href="https://www.tripadvisor.com.au/TravelersChoice-Restaurants-cFineDining-g255055" target="_blank" rel="noopener noreferrer">
+            <svg class="laurel" viewBox="0 0 40 64" aria-hidden="true" focusable="false">
+              <path fill="none" stroke="currentColor" stroke-width="1.6" d="M24 60C24 42 28 26 34 8"/>
+              <path fill="currentColor" d="M30 14c-9 1-14 8-9 13 6-2 9-8 9-13zm-1 11c-10 1-15 9-9 14 6-3 9-9 9-14zm-1 12c-10 2-14 11-8 15 5-3 8-10 8-15zm-1 12c-9 2-12 10-6 14 4-3 6-9 6-14zm0 11c-8 2-10 9-5 12 3-3 5-8 5-12z"/>
+            </svg>
+            <span>Voted best Australian fine dining restaurant by Tripadvisor 2021</span>
+            <svg class="laurel laurel-r" viewBox="0 0 40 64" aria-hidden="true" focusable="false">
+              <path fill="none" stroke="currentColor" stroke-width="1.6" d="M24 60C24 42 28 26 34 8"/>
+              <path fill="currentColor" d="M30 14c-9 1-14 8-9 13 6-2 9-8 9-13zm-1 11c-10 1-15 9-9 14 6-3 9-9 9-14zm-1 12c-10 2-14 11-8 15 5-3 8-10 8-15zm-1 12c-9 2-12 10-6 14 4-3 6-9 6-14zm0 11c-8 2-10 9-5 12 3-3 5-8 5-12z"/>
+            </svg>
+          </a>
+        </p>
+        <div class="hero-actions hero-reveal">
+          <a class="btn btn-gold" href="https://bookings.nowbookit.com/?accountid=747b471a-d9e9-45ab-a872-7ce4dbbeca39&amp;venueid=2345&amp;theme=light&amp;colors=hex,b8860b&amp;font=Open%20Sans" target="_blank" rel="noopener noreferrer">Book a table<span class="sr"> (opens in a new tab)</span></a>
+          <a class="btn btn-ghost desk-only" href="menu.html">View the menu</a>
+          <a class="btn btn-ghost mobile-only" href="tel:+61893679905">Call (08) 9367 9905</a>
+        </div>
+      </div>
+      <div class="hero-facts">
+        <p>Tuesday – Saturday, 5.30pm – late</p>
+        <p>3 Preston Street, Como WA 6152</p>
+        <p><a href="menu.html#fixed-price">2 courses $71 · 3 courses $93</a></p>
+      </div>
+    </section>
+
+    <section id="story" class="section bg-cream">
+      <div class="wrap grid-2 story">
+        <figure class="frame">
+          <picture>
+            <source type="image/avif" srcset="img/story-640.avif 640w, img/story-1124.avif 1124w" sizes="(min-width: 860px) 42vw, 100vw">
+            <source type="image/webp" srcset="img/story-640.webp 640w, img/story-1124.webp 1124w" sizes="(min-width: 860px) 42vw, 100vw">
+            <img class="reveal-img" src="img/story.jpg" width="1124" height="843" alt="Set tables and the wine wall in the Juniper and Bay dining room." loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <div class="reveal">
+          <p class="kicker">Our story</p>
+          <h2>Berries and leaves.</h2>
+          <p>Juniper &amp; Bay – berries and leaves – not only serve as the inspiration for our restaurant’s name but are also a key ingredient in all our stocks and sauces. They help creating a complex and strong backbone in the flavour profiles of our dishes.</p>
+          <p>After 10 years in East Fremantle’s popular George Street Bistro, Soren and Sabine are now operating their small and intimate fine-dining restaurant in Como. Located at the river end of Preston Street on the premises of the Windsor Lodge Hotel, we offer sophisticated European and Modern Australian cuisine.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="restaurant" class="section bg-ink">
+      <div class="wrap grid-2">
+        <figure class="frame">
+          <!-- Photo slot "duck": swap this img for a real photograph. Keep width, height and loading. -->
+          <img class="reveal-img" src="img/placeholders/duck.svg" width="960" height="720" alt="Placeholder illustration. A photograph of the oven roasted duck with port and prune jus, braised red cabbage and dumpling is not available yet." loading="lazy" decoding="async">
+        </figure>
+        <div class="duck-copy reveal">
+          <p class="kicker">Signature dish</p>
+          <h2>Oven roasted duck</h2>
+          <p class="lead">Port &amp; prune jus · braised red cabbage · dumpling</p>
+          <p class="muted">On our menu, unchanged, for well over 20 years.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="degustation" class="section bg-cream center">
+      <div class="wrap narrow reveal">
+        <p class="kicker">The degustation</p>
+        <h2>Five courses.</h2>
+        <p class="price-line">$120 · with 5 matched wines $52</p>
+        <a class="btn btn-light" href="menu.html#degustation">View menu</a>
+      </div>
+    </section>
+
+    <section aria-label="Gallery">
+      <ul class="gallery">
+        <li><img class="reveal-img" src="img/placeholders/gallery-room.svg" width="1200" height="800" alt="Placeholder illustration. A photograph of the dining room is not available yet." loading="lazy" decoding="async"></li>
+        <li><img class="reveal-img" src="img/placeholders/gallery-shelves.svg" width="1200" height="800" alt="Placeholder illustration. A photograph of the wine shelves is not available yet." loading="lazy" decoding="async"></li>
+        <li><img class="reveal-img" src="img/placeholders/gallery-glass.svg" width="1200" height="800" alt="Placeholder illustration. A photograph of a glass of red wine is not available yet." loading="lazy" decoding="async"></li>
+        <li><img class="reveal-img" src="img/placeholders/gallery-candle.svg" width="1200" height="800" alt="Placeholder illustration. A photograph of candlelight on the table is not available yet." loading="lazy" decoding="async"></li>
+        <li><img class="reveal-img" src="img/placeholders/gallery-dessert.svg" width="1200" height="800" alt="Placeholder illustration. A photograph of a dessert is not available yet." loading="lazy" decoding="async"></li>
+      </ul>
+    </section>
+
+    <section class="band" aria-label="Fixed-price dining">
+      <p><a href="menu.html#fixed-price">Two courses <em>$71</em> · Three courses <em>$93</em></a></p>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="wrap grid-2 contact-grid">
+        <div class="reveal">
+          <h2 class="label">Location &amp; contact</h2>
+          <p class="addr">3 Preston Street<br>Como WA 6152</p>
+          <p>Tuesday – Saturday, 5.30pm – late.<br>Last kitchen orders by 9pm.</p>
+          <p><a href="tel:+61893679905">(08) 9367 9905</a></p>
+          <p>General enquiries<br><a href="mailto:enquiries@juniperandbay.com.au">enquiries@juniperandbay.com.au</a></p>
+          <p>Bookings by email<br><a href="mailto:bookings@juniperandbay.com.au">bookings@juniperandbay.com.au</a></p>
+          <p><a class="btn btn-gold" href="https://bookings.nowbookit.com/?accountid=747b471a-d9e9-45ab-a872-7ce4dbbeca39&amp;venueid=2345&amp;theme=light&amp;colors=hex,b8860b&amp;font=Open%20Sans" target="_blank" rel="noopener noreferrer">Book a table<span class="sr"> (opens in a new tab)</span></a></p>
+          <p class="social">Find us elsewhere<br>
+            <a href="https://www.facebook.com/profile.php?id=61578388675672" target="_blank" rel="noopener noreferrer">Facebook</a> ·
+            <a href="http://www.tripadvisor.com.au/Restaurant_Review-g261673-d6895742-Reviews-Juniper_Bay-Como_Greater_Perth_Western_Australia.html" target="_blank" rel="noopener noreferrer">Tripadvisor</a> ·
+            <a href="https://instagram.com/juniperandbay/" target="_blank" rel="noopener noreferrer">Instagram</a> ·
+            <a href="http://www.yelp.com.au/biz/juniper-and-bay-como" target="_blank" rel="noopener noreferrer">Yelp</a> ·
+            <a href="https://www.goguide.com.au/wa/como/juniper--bay-48424651.html" target="_blank" rel="noopener noreferrer">GoGuide</a>
+          </p>
+        </div>
+        <div class="map" data-map data-map-src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13535.050907642444!2d115.8569531!3d-31.994447!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xd31391d86ed0f3c7!2sJuniper+%26+Bay!5e0!3m2!1sen!2sau!4v1435634979317">
+          <div class="map-facade">
+            <svg viewBox="0 0 800 640" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="640" fill="#12100e"/>
+              <g fill="none" stroke="#2c2822" stroke-width="1">
+                <path d="M0 70H800M0 150H800M0 230H800M0 310H800M0 390H800M0 470H800M0 550H800"/>
+                <path d="M70 0V640M150 0V640M230 0V640M310 0V640M390 0V640M470 0V640M550 0V640M630 0V640M710 0V640"/>
+              </g>
+              <path fill="#1a2830" d="M0 200C90 176 150 248 250 226C360 198 400 112 520 146C620 172 700 128 800 156L800 292C690 258 600 332 500 298C390 258 330 348 210 312C110 284 50 338 0 308Z"/>
+              <path fill="#243840" d="M0 236C120 258 190 198 320 236C430 268 490 196 800 236L800 276C520 250 410 320 250 278C140 246 70 300 0 276Z"/>
+              <g transform="translate(455 368)">
+                <path fill="#B8860B" d="M0 8C-14-16-12-36 0-48C12-36 14-16 0 8Z"/>
+                <circle cy="-32" r="5" fill="#0D0D0D"/>
+              </g>
+            </svg>
+            <div class="map-card">
+              <p><strong>Juniper &amp; Bay</strong><br>3 Preston Street, Como</p>
+              <button class="btn btn-gold" type="button" data-map-load>Load the map</button>
+              <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Juniper+%26+Bay%2C+3+Preston+Street%2C+Como+WA+6152">Open in Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="logo" href="index.html">
+        <img src="img/logo-184.avif" width="64" height="64" alt="Juniper &amp; Bay">
+      </a>
+      <ul class="footer-links">
+        <li><a href="menu.html">Menus</a></li>
+        <li><a href="https://giftcards.nowbookit.com/cards?accountid=747b471a-d9e9-45ab-a872-7ce4dbbeca39&amp;venueid=2345&amp;theme=blueGrey&amp;accent=254,151,0" target="_blank" rel="noopener noreferrer">Gift cards</a></li>
+        <li><a href="https://instagram.com/juniperandbay/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61578388675672" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a href="http://www.tripadvisor.com.au/Restaurant_Review-g261673-d6895742-Reviews-Juniper_Bay-Como_Greater_Perth_Western_Australia.html" target="_blank" rel="noopener noreferrer">Tripadvisor</a></li>
+      </ul>
+      <p class="fine">© Copyright 2026 Juniper &amp; Bay. Proprietors Sabine Treder and Soren Koberstein.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/motion.js" defer></script>
+</body>
+</html>
